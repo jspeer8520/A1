@@ -1,0 +1,8 @@
+[workspace]
+members = [
+    "programs/access-control",
+    "programs/store-identity-nft",
+    "programs/store-registry",
+    "programs/revenue-router"
+]
+resolver = "2"

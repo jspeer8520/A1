@@ -1,0 +1,10 @@
+{
+  "name": "optik-contracts",
+  "version": "1.0.0",
+  "description": "OPTIK Smart Contracts",
+  "scripts": {
+    "build": "anchor build",
+    "deploy:devnet": "anchor deploy --provider.cluster devnet",
+    "deploy:mainnet": "anchor deploy --provider.cluster mainnet"
+  }
+}

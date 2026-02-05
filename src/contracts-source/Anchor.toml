@@ -1,0 +1,15 @@
+[toolchain]
+anchor_version = "0.30.0"
+
+[provider]
+cluster = "Devnet"
+wallet = "~/.config/solana/id.json"
+
+[programs.devnet]
+access_control = "HV82pihSHpdwSYYxTmbgtiJV7AWE7eBPKy1GWf45nGEM"
+store_identity_nft = "E8cF4DNufDQnMYyf4CcmiuJNaon6sy5D8NKX6guSDqJ4"
+revenue_router = "8krB4czBiQnR7BvuYvwYarHfUjVH6YszSbRoxphwjrhr"
+store_registry = "57BdVwNEY9mb2EGv8wkKbPiUxdBi1FAw9JHocDCe2Y2U"
+
+[registry]
+url = "https://api.github.com/repos/coral-xyz/anchor"
